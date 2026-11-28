@@ -6032,6 +6032,8 @@ public import Mathlib.NumberTheory.Cyclotomic.Discriminant
 public import Mathlib.NumberTheory.Cyclotomic.Gal
 public import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots
 public import Mathlib.NumberTheory.Dioph
+public import Mathlib.NumberTheory.DiophantineApproximation.AffineCeil.Basic
+public import Mathlib.NumberTheory.DiophantineApproximation.AffineCeil.Bounds
 public import Mathlib.NumberTheory.DiophantineApproximation.Basic
 public import Mathlib.NumberTheory.DiophantineApproximation.ContinuedFractions
 public import Mathlib.NumberTheory.DiophantineApproximation.Hurwitz
